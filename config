@@ -6,6 +6,9 @@ set $right l
 set $term kitty
 set $menu fuzzel
 
+# exec wireplumber
+# exec pipewire
+
 output * bg dark.jpeg fill
 
 input type:keyboard {
